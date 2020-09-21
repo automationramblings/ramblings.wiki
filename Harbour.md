@@ -1,0 +1,1 @@
+![](https://github.com/automationramblings/ramblings/raw/master/image/ColingtonHarbour.jpeg)
